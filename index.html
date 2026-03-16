@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema Logístico - Consulta de Lote</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+</head>
+
+<body>
+
+<h1>Sistema Logístico - Consulta de Lote</h1>
+
+<hr>
+
+<div class="upload">
+
+<h3>Carregar Planilha ZSD036</h3>
+
+<input type="file" id="zsd" accept=".xlsx,.xls">
+
+<div class="barra">
+<div id="progresso"></div>
+</div>
+
+</div>
+
+<hr>
+
+<div class="consulta">
+
+<h3>Consulta</h3>
+
+<input type="text" id="ordem" placeholder="Digite a Ordem">
+
+<input type="text" id="item" placeholder="Digite o Item">
+
+<input type="text" id="lote" placeholder="Digite o Volume / Lote">
+
+<button onclick="consultar()">Consultar</button>
+
+</div>
+
+<hr>
+
+<div class="resultado">
+
+<h3>Resultado</h3>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Material</th>
+<th>Descrição</th>
+<th>Tipo</th>
+<th>Lote</th>
+<th>Documento</th>
+<th>Data</th>
+<th>Usuário</th>
+<th>Tappi Number</th>
+</tr>
+
+</thead>
+
+<tbody id="resultadoTabela">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
